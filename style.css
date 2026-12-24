@@ -162,6 +162,8 @@ body:has(dialog[open]){overflow:hidden}
 .look{display:block;width:100%;cursor:zoom-in}
 .look img{aspect-ratio:4/5}
 #jamdani img{object-position:65% center}
+/* In two-column spreads, lead the middle story with the photograph. */
+#friends{grid-area:1/1}
 #friends img{aspect-ratio:2/1;object-position:50% top}
 .look:focus-visible{outline:2px solid var(--rust);outline-offset:5px}
 @media(max-width:760px){
