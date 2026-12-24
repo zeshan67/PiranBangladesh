@@ -1,106 +1,117 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Piran Bangladesh — Studio Studies</title>
-<meta name="description" content="Explore Piran Bangladesh, a Dhaka womenswear label. Three studies in cloth, colour and everyday dressing.">
-<style>
-*{box-sizing:border-box}
-body{margin:0;color:#211d18;background:#faf9f6;font:14px Arial,sans-serif}
-a,button{color:inherit;text-decoration:none;cursor:pointer}
-button{background:none;border:0;padding:0;font:inherit}
-a:hover,button:hover{text-decoration:underline;text-underline-offset:5px}
-header,footer,.bar{display:flex;align-items:center;justify-content:space-between;padding:0 3vw}
-header{height:80px;position:sticky;top:0;background:#faf9f6;z-index:3}
-nav{display:flex;gap:2.6vw;flex:1}
-nav:last-child{justify-content:end}
-.logo{font:46px/1 'Times New Roman',serif;letter-spacing:-.065em;padding-right:.07em}
-.logo:hover{text-decoration:none}
-.hero{height:calc(100svh - 80px);min-height:430px;position:relative;background:#ad7752;color:white;display:flex}
-img{width:100%;display:block;object-fit:cover}
-.hero img{width:50%;object-position:50% 7%}
-.hero img+img{object-position:center}
-.bar{position:absolute;bottom:0;width:100%;height:150px;padding-top:65px;background:linear-gradient(transparent,#24130477);text-shadow:0 1px 6px #473121}
-.bar a{position:absolute;left:50%;transform:translateX(-50%);border-bottom:1px solid;padding:6px 0;text-decoration:none}
-.controls{display:flex;align-items:center;gap:12px;font-variant-numeric:tabular-nums}
-.controls button{font-size:26px;width:44px;height:44px}
-section{scroll-margin-top:80px}
-#looks{padding:7vw 3vw}
-h1,h2{font:normal clamp(44px,6vw,110px)/1 Georgia,serif;letter-spacing:-.06em;margin:0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1vw;margin-top:3vw}
-.grid img{aspect-ratio:2/3;object-position:50% 15%}
-.grid span{display:flex;justify-content:space-between;padding:16px 0}
-#story{border-block:1px solid #d4cfc7;display:grid;grid-template-columns:1fr 1fr;padding:8vw 3vw;gap:4vw}
-p{font:normal clamp(23px,2.3vw,44px)/1.23 Georgia,serif;letter-spacing:-.025em;margin:0 0 1em}
-.line{border-bottom:1px solid;padding-bottom:4px;text-decoration:none!important}
-footer{height:110px}
-dialog{border:0;padding:0;color:inherit;background:#faf9f6;width:min(96vw,1180px);max-height:95svh}
-dialog::backdrop{background:#221606aa}
-dialog .pair{display:flex}
-dialog img{width:50%;height:64svh;object-fit:contain;background:#eee9e2}
-dialog header{position:static;height:60px}
-aside{padding:24px 3vw 32px}
-aside p{font-size:23px}
-@media(max-width:720px){
-body{font-size:13px}header{height:66px}header,footer,.bar{padding-inline:5vw}
-.logo{font-size:34px}nav{gap:14px}nav:first-child a:nth-child(2),nav:last-child a:first-child{display:none}
-.hero{height:calc(100svh - 66px);min-height:375px}
-.hero img{width:100%}.hero img+img,.bar a{display:none}
-.controls{gap:3px}
-#looks,#story{padding:56px 5vw}.grid,#story{grid-template-columns:1fr;gap:25px}.grid{margin-top:32px}
-section{scroll-margin-top:66px}
-dialog .pair{display:block}dialog img{height:auto;width:100%}dialog header{position:sticky}
-}
-</style>
-<header><nav><a href="#looks">Lookbook</a><a href="#story">Our story</a></nav><a class="logo" href="#">PIRAN</a><nav><a href="https://www.instagram.com/piran_bd/">Instagram ↗</a><a href="https://m.me/piranbyjoyeeta">Enquire ↗</a></nav></header>
+<title>Piran Bangladesh — A thread through Bengal</title>
+<meta name="description" content="The story of Jamdani, the haat and contemporary dress in Dhaka. Explore Piran’s drawings and garments.">
+<link rel="icon" href="images/piran.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+<nav><a href="#story">The sisters</a><a href="#studio">Design</a></nav>
+<a href="#top"><img class="logo" src="images/piran.png" alt="Piran Bangladesh"></a>
+<nav><a href="#looks">Lookbook</a><a href="https://www.instagram.com/piran_bd/">Instagram ↗</a></nav>
+</header>
 <main>
-<div class="hero" aria-label="Studio studies">
-<img src="images/ivory.webp" alt="Ivory dress against a peach wall"><img src="images/fold.webp" alt="A hand gathers the light fabric">
-<div class="bar"><button id="name" aria-live="polite">Ivory Fold</button><a href="#looks">Explore the looks ↓</a><div class="controls"><button aria-label="Previous look">←</button><span>01 / 03</span><button aria-label="Next look">→</button></div></div>
+<section class="cover split">
+<div class="front">
+<img class="mark" src="images/motif.webp" alt="">
+<small>Piran Bangladesh &nbsp; · &nbsp; Dhaka</small>
+<h1>A thread<br>through <i>Bengal</i></h1>
+
+<a class="under" href="#story"><span>Read the story</span>　↓</a>
 </div>
-<section id="looks"><h1>Studio studies</h1><div class="grid"></div></section>
-<section id="story"><h2>Our story</h2><div><p>At Piran, we explore the textiles of Bangladesh through clothes you can reach for every day.</p><p>In Dhaka, we play with familiar shapes. A line of olive around a sleeve. A loose fold of ivory held in one hand. A fine tie against bright blue.</p><p>Our favourite details are the ones you notice up close.</p><a class="line" href="https://www.facebook.com/piranbyjoyeeta">Follow Piran on Facebook ↗</a></div></section>
+<img class="lead" src="images/fusion.webp" fetchpriority="high" alt="Piran’s ochre sleeve and geometric bodice beneath a triangular earring">
+</section>
+<section id="story" class="intro">
+<small>Piran’s beginnings　 /　 Dhaka</small>
+<h2>The sisters behind Piran</h2>
+<p>On Puly’s white sari, gold follows the border. On Joyeeta’s purple dress, tiny flecks of colour interrupt fine lines. The sisters grew up wearing local cloth. When they could choose their own clothes, they kept reaching for it.</p>
+<div class="portraits">
+<figure><img src="images/puly.webp" width="1008" height="1012" alt="Nazifa Tabassum Puly in a white sari with a gold border"><figcaption><strong>Nazifa Tabassum Puly</strong><span>Co-founder &amp; architect</span></figcaption>
+<p>Puly ran the day-to-day work of Piran. The sisters wanted three generations in one family to find clothes they liked at prices they could afford.</p></figure>
+<figure><img src="images/joyeeta.webp" width="1200" height="1200" alt="Zarin Tasnim Joyeeta wearing a purple dress by blue shutters"><figcaption><strong>Zarin Tasnim Joyeeta</strong><span>Co-founder, textile engineer &amp; designer</span></figcaption>
+<p>Joyeeta led the work from fabric selection to finished garment. Who gets to wear Jamdani? Her early designs for Piran put panjabis alongside fatuas and kameez sets.</p></figure>
+</div>
+<p>The sisters first imagined giving Jamdani saris a second life. As orders grew, they turned to cloth by the yard. The story of Jamdani cut and sewn into clothing goes back centuries, to the looms around Dhaka.</p>
+<a class="under" href="https://www.tbsnews.net/feature/mode/piran-sister-duos-initiative-create-market-locally-sourced-fabrics-223219">The Business Standard　·　2021 ↗</a>
+</section>
+<article id="history">
+<div class="intro">
+<small>01　 /　 <span>Shitalakhya River</span></small>
+<h2>Two at the loom</h2>
+<p>In Narayanganj, a master weaver calls out a pattern in rhythmic phrases known as <i>buli</i>. Beside them, an apprentice listens for where the next thread should go.</p>
+</div>
+<div class="split history">
+<img loading="lazy" src="images/cloth.webp" alt="Pale cloth and a stepped gold border from the Haat design archive">
+<div class="text">
+<h3>Inside a flower</h3>
+<p>To weave a Jamdani flower, the weaver adds extra weft only where the petals belong. The ground continues across the width of the loom. The flower seems to float.</p>
+<p>Along the Shitalakhya, weaving spills out of the loom room. Yarn is dressed with rice starch and left to dry. Preparing the warp takes a long walk between bamboo stakes. Women do much of this work.</p>
+<p>When a courtyard floods, where does the yarn dry? A garment’s story includes the ground under the weaver’s feet.</p>
+<a class="under" href="#sources">Field notes &amp; sources ↓</a>
+</div></div>
+<div class="timeline">
+<small>02　 /　 <span>The politics of cloth</span></small>
+<h2>Who sets the price?</h2>
+<div class="dates">
+<details open><summary>1600s　 A court commission</summary><p>Jamdani travelled from Bengal to the Mughal court among the finest muslins sent as tribute. Tailors cut the cloth into kurtas and sherwanis. Wearing Jamdani beyond the sari has a long history.</p></details>
+<details><summary>1750s　 The cost of an advance</summary><p>A weaver could once take advances from several buyers. As the East India Company tightened control through its agents, debt and contracts made it harder to choose whom to sell to. The same advance that paid for yarn could take away a choice.</p></details>
+<details><summary>1830s　 A changing market</summary><p>Court patronage faded while cheaper British mill cloth entered the market. Private merchants and Bengali women buying saris helped sustain Dhaka’s weaving communities.</p></details>
+<details><summary>1947 &amp; 1971　 Homes and looms</summary><p>Partition separated weavers from customers who moved to West Bengal. During Bangladesh’s Liberation War, homes and looms suffered damage and supplies were interrupted. Rebuilding a home could mean rebuilding a livelihood.</p></details>
+<details><summary>2013 &amp; 2016　 After recognition</summary><p>UNESCO inscribed the art of Jamdani weaving in 2013. In 2016 Jamdani became Bangladesh’s first registered geographical indication. Recognition leaves a question open. How much of the final price reaches each person who prepared and wove the cloth?</p></details>
+</div>
+</div>
+</article>
+<section class="haat split">
+<div class="text">
+<small>03　 /　 <span>Rupganj</span></small>
+<h2>Friday at the <i>haat</i></h2>
+<p>Six to eight in the morning. In a 2018 study of Jamdani Palli, that was the entire trading window of the Friday market. Nearly two thirds of the cloth sold there came from outside the estate.</p>
+<p>A weaving neighbourhood reaches as far as the yarn shops, the roads and the people who arrive with cloth before breakfast.</p>
+<p>Think of a Jamdani sari folded away for a celebration and a checked <i>gamcha</i> thrown over a shoulder every morning. Both have something to teach a designer. Which cloth do we call precious, and which do we keep closest?</p>
+</div>
+<figure><img loading="lazy" src="images/kantha.webp" alt="A dark textile with honeycomb shapes and a turning border"><figcaption>Haat archive　 /　 Border and field</figcaption></figure>
+</section>
+<section class="intro beraid">
+<small>Beraid　 /　 Dhaka　 /　 2023</small>
+<h2>The makers wore the clothes</h2>
+<p>At Alliance Française de Dhaka, saris hung like laundry outside a home. On the runway, artisans from Beraid and their families wore clothes they had made.</p>
+<div class="columns">
+<p>With support from SAJIDA Foundation, Joyeeta spent eight weeks teaching design, colour, appliqué and sewing to 22 women. Used cloth found a place in fifteen new garments.</p>
+<p>Rafid Al Zahur’s photographs shared the exhibition with Piran’s work. Puly hoped the next step would be paid commissions for the makers from other fashion houses.</p>
+</div>
+<a class="under" href="https://www.tbsnews.net/features/mode/needle-thread-and-splash-water-platform-beraids-women-community-681338">The Business Standard　·　2023 ↗</a>
+</section>
+<section id="studio" class="split">
+<div class="work"><img src="images/plan.webp" alt="Drawing of an orange-sleeved dress alongside its repeating geometric motif" loading="lazy"></div>
+<div class="text">
+<small>04　 /　 <span>Piran’s sketchbook</span></small>
+<h2>A drawing, <i>worn</i></h2>
+<p>Follow the empty centre of the flower. Smaller echoes of it circle the edge. On paper the drawing measures 22 centimetres across. On the dress, the neckline cuts through the repeat.</p>
+<p>At Piran in Dhaka, we experiment with the rhythms of Bangladeshi textiles in the flare of a sleeve, the cut of a neckline and the clothes we wear on ordinary days.</p>
+<div class="tabs"><button aria-pressed="true">Drawing</button><button aria-pressed="false">Full sheet</button><button aria-pressed="false">On the body</button></div>
+</div></section>
+<section id="looks">
+<small>05　 /　 <span>The Piran wardrobe</span></small>
+<h2>Dressing for the everyday</h2>
+<div class="grid"></div>
+</section>
+<section id="sources"><details><summary>Research &amp; reading</summary>
+<a href="https://jamdanifestival.com/the-jamdani-tradition/">Hameeda Hossain — The Jamdani Tradition ↗</a>
+<a href="https://en.banglapedia.org/index.php/Jamdani">Banglapedia — Jamdani ↗</a>
+<a href="https://cpd.org.bd/wp-content/uploads/2017/01/Protecting-Bangladesh%E2%80%99s-GI-Interests_The-Case-of-Jamdani-2014.pdf">Centre for Policy Dialogue — Yarn preparation and the division of labour ↗</a>
+<a href="https://bidslink.bids.org.bd/bidsorgbd/completed_research/Final%20Report_BSCIC%20Study_18.12.2018%29.pdf#page=48">BIDS — Jamdani Palli, section 3.12 (2018) ↗</a>
+<a href="https://www.thedailystar.net/business/economy/industries/news/jamdani-industrial-estate-tale-unmet-dreams-2164286">The Daily Star — Waterlogging at the weaving estate ↗</a>
+<a href="https://ich.unesco.org/en/RL/traditional-art-of-jamdani-weaving-00879">UNESCO — Traditional art of Jamdani weaving ↗</a>
+<a href="https://www.thedailystar.net/frontpage/jamdani-finally-gets-recognition-1316581">The Daily Star — GI registration ↗</a>
+<a href="https://www.thedailystar.net/lifestyle/cover-story/the-life-cycle-gamcha-1566922">The Daily Star — The life cycle of Gamcha ↗</a>
+</details></section>
 </main>
-<footer><a href="#">Piran Bangladesh ↑</a><a href="#story">Our story</a><a href="https://www.instagram.com/piran_bd/">Instagram ↗</a></footer>
-<dialog aria-labelledby="title"><header><strong id="title"></strong><button id="close">Close ×</button></header><div class="pair"><img alt=""><img alt=""></div><aside><p></p><a class="line" href="https://m.me/piranbyjoyeeta">Ask Piran about sizing and price ↗</a></aside></dialog>
-<script>
-const looks=[
-['Ivory Fold','ivory','fold','A loose ivory dress with a rippled edge. The trim turns at the waist and follows the fabric down to the hem.'],
-['Olive Line','olive','stitch','An olive border frames a scattering of small diamonds. The same green returns at the sleeve and hem.'],
-['Blue Tie','blue','lagoon','A fine cord ties to one side of the neckline. Small motifs run diagonally across the turquoise tunic.']
-];
-const $=s=>document.querySelector(s), modal=$('dialog');
-let active=0;
-function pair(target,i){
- const [label,a,b,caption]=looks[i];
- target.querySelectorAll('img').forEach((img,j)=>{
- img.src='images/'+(j?b:a)+'.webp';
- img.alt=j?caption:label+' — studio portrait';
- });
-}
-function show(n){
- active=(n+looks.length)%looks.length;
- pair($('.hero'),active);
- $('#name').textContent=looks[active][0];
- $('.controls span').textContent='0'+(active+1)+' / 03';
-}
-function detail(i){
- pair(modal,i);
- $('#title').textContent=looks[i][0];
- $('aside p').textContent=looks[i][3];
- modal.showModal();modal.scrollTop=0;
-}
-looks.forEach(([label,key],i)=>{
- const button=document.createElement('button');
- button.innerHTML='<img loading="lazy" alt="" src="images/'+key+'.webp"><span>'+label+'<b>＋</b></span>';
- button.onclick=()=>detail(i);
- $('.grid').append(button);
-});
-$('#name').onclick=()=>detail(active);
-$('#close').onclick=()=>modal.close();
-$('.controls button').onclick=()=>show(active-1);
-$('.controls button:last-child').onclick=()=>show(active+1);
-document.onkeydown=e=>{if(!modal.open && ['ArrowLeft','ArrowRight'].includes(e.key))show(active+(e.key==='ArrowLeft'?-1:1))};
-</script>
-</html>
+<footer><a href="#top">Piran Bangladesh ↑</a><a href="https://www.facebook.com/piranbyjoyeeta">Facebook ↗</a><a href="https://www.instagram.com/piran_bd/">Instagram ↗</a></footer>
+<dialog aria-labelledby="title"><div class="row"><strong id="title"></strong><button id="close">Close ×</button></div><div class="pair"></div><aside><p></p><a class="under" href="https://m.me/piranbyjoyeeta">Ask Piran about sizing and price ↗</a></aside></dialog>
+<script src="site.js"></script></body></html>
+
 
