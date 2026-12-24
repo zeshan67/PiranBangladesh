@@ -133,32 +133,24 @@ footer,footer nav{font-size:12px;gap:10px}
  .grid button:hover img,.grid button:focus-visible img{filter:none}
 }
 
-/* The captions share one reading area beneath the ink studies. */
-#history{padding:clamp(38px,5vw,80px) 0;border-block:1px solid var(--rule);text-align:center}
-#history h2{font-size:clamp(38px,4vw,62px)}
-.plates{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:start}
-.plates details{display:contents}
-.plates summary{grid-row:1;padding:12px 0;font:italic clamp(16px,1.4vw,22px) Georgia,serif;color:#65594d}
-.plates summary:after{display:none}
-.plates summary::-webkit-details-marker{display:none}
-.plates summary span{display:block;aspect-ratio:10/7;width:94%;margin:0 auto 18px;background:url(images/ink.svg) no-repeat 0 0/600% 100%;mix-blend-mode:multiply;opacity:.65}
-.plates details:nth-child(2) span{background-position:20% center}
-.plates details:nth-child(3) span{background-position:40% center}
-.plates details:nth-child(4) span{background-position:60% center}
-.plates details:nth-child(5) span{background-position:80% center}
-.plates details:nth-child(6) span{background-position:100% center}
-.plates details[open] summary,.plates summary:hover{color:var(--rust);text-decoration:underline;text-underline-offset:7px}
-.plates details[open] span,.plates summary:hover span{opacity:1}
-.plates details::details-content{grid-column:1/-1;grid-row:2}
-.plates details:not([open])::details-content{display:none}
-.plates h3,.plates p{grid-column:1/-1}
-.plates h3{font-size:clamp(27px,2.6vw,40px);margin:28px 0 12px;letter-spacing:-.035em}
-.plates p{max-width:60ch;margin:auto;line-height:1.55;font:clamp(17px,1.32vw,22px)/1.55 Georgia,serif}
+#history{padding:clamp(34px,4vw,68px) 0;border-block:1px solid var(--rule)}
+#centuries{font-size:clamp(36px,4vw,62px);text-align:center}
+.years{display:flex;justify-content:space-between;max-width:580px;margin:auto}
+.years button{font:italic clamp(15px,1.45vw,21px) Georgia,serif;color:#65594d;min-height:44px}
+.years [aria-pressed=true]{color:var(--rust);text-decoration:underline;text-underline-offset:7px}
+#sketches figure:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;max-width:1080px;margin:auto}
+.ink{background:url(images/places.webp) no-repeat 0 0/200% 300%;aspect-ratio:1;mix-blend-mode:multiply;clip-path:inset(0 3% 0 2.5%)}
+#sketches figcaption{grid-column:auto;color:var(--ink);font-style:normal;max-width:45ch}
+#sketches h3{font-size:clamp(30px,3vw,46px);margin:0 0 18px}
+#sketches p{font-size:clamp(17px,1.4vw,22px)}
 @media(max-width:760px){
- .plates{grid-template-columns:repeat(3,minmax(0,1fr))}
- .plates details:nth-child(n+4) summary{grid-row:2}
- .plates details::details-content{grid-row:3}
- .plates summary span{margin-bottom:7px}
+ #sketches figure:not([hidden]){display:block;max-width:420px}
+ .ink{width:min(82%,290px);margin:0 auto 12px}
+ #sketches figcaption{text-align:center;min-height:200px}
+ #sketches h3{margin-bottom:12px}
+}
+
+@media(max-width:760px){
  .grid{grid-template-columns:1fr 1fr;gap:12px}
  .grid button,.grid button:nth-child(-n+2){grid-column:span 1}
  .grid button:first-child{grid-column:span 2}

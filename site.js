@@ -35,10 +35,21 @@ tabs.forEach((tab,i)=>tab.onclick=()=>{
  img.alt=['Ochre dress sketch and repeat','Design sheet with four garments','White winged sleeves with the angular design from the top left of the sheet'][i];
 });
 
-const plates=[...document.querySelectorAll('.plates details')];
-plates.forEach(plate=>{
- plate.querySelector('summary').addEventListener('click',event=>{
-  event.preventDefault();
-  plates.forEach(other=>other.open=other===plate);
+const periods=[...document.querySelectorAll('.years button')];
+const sketches=[...document.querySelectorAll('#sketches figure')];
+function selectPeriod(index){
+ periods.forEach((button,i)=>{
+  button.setAttribute('aria-pressed',String(i===index));
+  sketches[i].hidden=i!==index;
  });
+}
+periods.forEach((button,index)=>{
+ button.onclick=()=>selectPeriod(index);
+ button.onkeydown=event=>{
+  if(!['ArrowLeft','ArrowRight'].includes(event.key))return;
+  event.preventDefault();
+  const next=(index+(event.key==='ArrowRight'?1:-1)+periods.length)%periods.length;
+  periods[next].focus();
+  selectPeriod(next);
+ };
 });
