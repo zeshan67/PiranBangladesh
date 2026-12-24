@@ -3,17 +3,9 @@ const modal=$('dialog');
 for(const button of document.querySelectorAll('.look')){
  button.onclick=()=>{
   const image=button.querySelector('img');
-  $('#title').textContent=button.querySelector('span').textContent;
+  $('#title').textContent=button.dataset.title;
   $('aside p').textContent=image.alt;
-  const main=button.firstElementChild.cloneNode(true);
-  const pair=$('.pair');
-  pair.replaceChildren(main);
-  if(button.dataset.extra){
-   const detail=new Image();
-   detail.src='images/'+button.dataset.extra+'.webp';
-   detail.alt='Detail of '+$('#title').textContent;
-   pair.append(detail);
-  }
+  $('.pair').replaceChildren(image.cloneNode(true));
   modal.showModal();
   modal.scrollTop=0;
  };
