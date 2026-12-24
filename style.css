@@ -101,3 +101,12 @@ h1{font-size:min(13vw,7.8svh)}
 @media(max-width:660px){.portraits{grid-template-columns:1fr;margin:35px auto}nav:first-child a+a{display:none}}
 
 .front .under{margin-top:4vh}@media(max-width:660px){nav:last-child a+a{display:none}}
+
+footer nav{flex:0 0 auto;gap:20px}
+footer nav a{display:inline!important}
+.work{min-width:0}
+.work img{aspect-ratio:1}
+.haat figure{min-width:0}
+@media(max-width:760px){footer,footer nav{font-size:12px;gap:10px}.haat img{aspect-ratio:4/5}}
+@media(max-width:360px){footer{flex-direction:column;justify-content:center}}
+.grid button:first-child img{object-position:50% 10%}
