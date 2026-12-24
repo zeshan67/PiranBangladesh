@@ -58,6 +58,21 @@ bindViews('#looks',i=>{
  $('#gamcha').hidden=i!==1;
 });
 
+// Reveal the lookbook panel before scrolling to it, including on direct links.
+function openGamcha(){
+ if(location.hash!=='#gamcha') return;
+ $('#looks [aria-controls="gamcha"]').click();
+ $('#looks').scrollIntoView();
+}
+$('#gamcha-story a').addEventListener('click', e=>{
+ if(location.hash==='#gamcha'){
+  e.preventDefault();
+  openGamcha();
+ }
+});
+window.addEventListener('hashchange',openGamcha);
+openGamcha();
+
 const periods=[...document.querySelectorAll('.years button')];
 const sketches=[...document.querySelectorAll('#sketches figure')];
 function selectPeriod(index){

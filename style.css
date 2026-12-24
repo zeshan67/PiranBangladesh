@@ -189,3 +189,13 @@ footer,footer nav{font-size:12px;gap:10px}
  #exhibition .copy{grid-row:1}
  #sudin .tabs{gap:18px}
 }
+
+#jamdani-fusion img,#hatirpool img{height:auto;aspect-ratio:2/1;object-position:50% 0}
+#hatirpool img{aspect-ratio:2.4;object-position:50% 83%}
+#jamdani-fusion .spread,#hatirpool .spread{margin-top:clamp(24px,3vw,52px);align-items:start}
+#jamdani-fusion h2,#hatirpool h2{margin:0}
+#gamcha-story .under,#hatirpool .under{text-decoration:none}
+@media(max-width:760px){
+ #jamdani-fusion img{aspect-ratio:auto}
+ #hatirpool img{aspect-ratio:1.55;object-position:60% 84%}
+}
