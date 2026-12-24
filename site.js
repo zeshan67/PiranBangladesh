@@ -7,6 +7,13 @@ const looks=[
 ];
 const $=s=>document.querySelector(s);
 const modal=$('dialog');
+function frame(img,key){
+ if(key!=='cape') return img;
+ const frame=document.createElement('div');
+ frame.className='cape';
+ frame.append(img);
+ return frame;
+}
 function detail([key,extra,name,caption]){
  $('#title').textContent=name;
  $('aside p').textContent=caption;
@@ -14,7 +21,7 @@ function detail([key,extra,name,caption]){
   const img=new Image();
   img.src='images/'+src+'.webp';
   img.alt=i?caption:name;
-  return img;
+  return frame(img,src);
  });
  $('.pair').replaceChildren(...images);
  modal.showModal();
@@ -23,6 +30,7 @@ function detail([key,extra,name,caption]){
 for(const item of looks){
  const button=document.createElement('button');
  button.innerHTML='<img alt="" loading="lazy" src="images/'+item[0]+'.webp"><span>'+item[2]+'<b aria-hidden="true">＋</b></span>';
+ if(item[0]==='cape') button.prepend(frame(button.firstElementChild,item[0]));
  button.onclick=()=>detail(item);
  $('.grid').append(button);
 }
