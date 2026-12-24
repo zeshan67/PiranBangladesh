@@ -34,6 +34,9 @@ tabs.forEach((tab,i)=>tab.onclick=()=>{
  img.src='images/'+['plan','drawing','wings'][i]+'.webp';
  img.alt=['Ochre dress sketch and repeat','Design sheet with four garments','White winged sleeves with the angular design from the top left of the sheet'][i];
 });
-function reveal(){if(location.hash==='#sources') $('#sources details').open=true}
-window.addEventListener('hashchange',reveal);reveal();
-
+function reveal(){
+ if(location.hash==='#history') $('#history').open=true;
+}
+$('a[href="#history"]').addEventListener('click',()=>$('#history').open=true);
+window.addEventListener('hashchange',reveal);
+reveal();
