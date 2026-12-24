@@ -165,3 +165,13 @@ footer,footer nav{font-size:12px;gap:10px}
  #collection h2,#collection h3{font-size:clamp(34px,8.5vw,46px)}
 
 }
+
+#contact{
+ width:min(89%,1160px);margin:auto;padding-block:clamp(48px,6vw,96px);
+ border-top:1px solid var(--rule);align-items:stretch;row-gap:44px;
+ scroll-margin-top:var(--bar)
+}
+#contact>div{display:flex;flex-direction:column}
+#contact h2{font-size:clamp(36px,3.8vw,60px)}
+.contact-links{display:flex;flex-wrap:wrap;gap:24px;margin-top:auto}
+.contact-links a{padding-block:12px 8px;line-height:1.6}
