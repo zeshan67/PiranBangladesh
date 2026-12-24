@@ -1,38 +1,22 @@
-const looks=[
- ['rose',null,'Rose Fold','A side tie draws a bright pink tunic over a long, loose skirt.'],
- ['cape',null,'Story Cloth','A border of small scenes follows the angled hem of a cream cape.'],
- ['ivory','fold','Ivory Fold','A rippled trim turns at the waist and follows the folds of the dress.'],
- ['olive','stitch','Olive Line','A small diamond repeats inside a fine green border.'],
- ['blue','lagoon','Blue Tie','A fine tie sits to one side of the turquoise neckline.']
-];
 const $=s=>document.querySelector(s);
 const modal=$('dialog');
-function frame(img,key){
- if(key!=='cape') return img;
- const frame=document.createElement('div');
- frame.className='cape';
- frame.append(img);
- return frame;
-}
-function detail([key,extra,name,caption]){
- $('#title').textContent=name;
- $('aside p').textContent=caption;
- const images=[key,extra].filter(Boolean).map((src,i)=>{
-  const img=new Image();
-  img.src='images/'+src+'.webp';
-  img.alt=i?caption:name;
-  return frame(img,src);
- });
- $('.pair').replaceChildren(...images);
- modal.showModal();
- modal.scrollTop=0;
-}
-for(const item of looks){
- const button=document.createElement('button');
- button.innerHTML='<img alt="" loading="lazy" src="images/'+item[0]+'.webp"><span>'+item[2]+'<b aria-hidden="true">＋</b></span>';
- if(item[0]==='cape') button.prepend(frame(button.firstElementChild,item[0]));
- button.onclick=()=>detail(item);
- $('.grid').append(button);
+for(const button of document.querySelectorAll('.look')){
+ button.onclick=()=>{
+  const image=button.querySelector('img');
+  $('#title').textContent=button.querySelector('span').textContent;
+  $('aside p').textContent=image.alt;
+  const main=button.firstElementChild.cloneNode(true);
+  const pair=$('.pair');
+  pair.replaceChildren(main);
+  if(button.dataset.extra){
+   const detail=new Image();
+   detail.src='images/'+button.dataset.extra+'.webp';
+   detail.alt='Detail of '+$('#title').textContent;
+   pair.append(detail);
+  }
+  modal.showModal();
+  modal.scrollTop=0;
+ };
 }
 $('#close').onclick=()=>modal.close();
 function bindViews(selector, select){
@@ -53,26 +37,6 @@ bindViews('#sudin',i=>{
  workshop.src=i?'images/applique.webp':'images/beraid.webp';
  workshop.alt=i?'Two children wearing appliqué next to a red dress with a stitched figure in a green skirt.':workshopAlt;
 });
-bindViews('#looks',i=>{
- $('#collection').hidden=i!==0;
- $('#gamcha').hidden=i!==1;
-});
-
-// Reveal the lookbook panel before scrolling to it, including on direct links.
-function openGamcha(){
- if(location.hash!=='#gamcha') return;
- $('#looks [aria-controls="gamcha"]').click();
- $('#looks').scrollIntoView();
-}
-$('#gamcha-story a').addEventListener('click', e=>{
- if(location.hash==='#gamcha'){
-  e.preventDefault();
-  openGamcha();
- }
-});
-window.addEventListener('hashchange',openGamcha);
-openGamcha();
-
 const periods=[...document.querySelectorAll('.years button')];
 const sketches=[...document.querySelectorAll('#sketches figure')];
 function selectPeriod(index){
