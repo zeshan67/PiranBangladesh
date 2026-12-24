@@ -156,19 +156,11 @@ footer,footer nav{font-size:12px;gap:10px}
 }
 
 .ink{filter:url(#pressure)}
-.portrait,.cape{overflow:hidden}
-.portrait{aspect-ratio:1}
-.portrait>div,.cape{position:relative}
-.portrait>div{transform:translate(-14%, -1%) scale(1.33);transform-origin:55% 0}
-.profiles .portrait img{aspect-ratio:auto;filter:grayscale(1) contrast(1.04)}
-.portrait>div::after,.cape::after{
- content:"";position:absolute;inset:0;pointer-events:none;
- backdrop-filter:blur(clamp(4px,.55vw,8px));
-}
-.portrait>div::after{clip-path:url(#portrait-background);background:#e8e3db0a}
+.profiles img.puly{object-position:50% 68%;filter:none}
+.cape{overflow:hidden;position:relative}
 .cape::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
  clip-path:url(#cape-wall);
- backdrop-filter:none;
  background:linear-gradient(115deg,#898b87,#777871 65%,#86867d);
  mask-image:linear-gradient(black 24%,transparent 39%);
 }
