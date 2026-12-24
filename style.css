@@ -100,7 +100,10 @@ footer,footer nav{font-size:12px;gap:10px}
 @media(max-width:660px){header nav:first-child a+a,header nav:last-child a+a{display:none}}
 @media(max-width:360px){footer{flex-direction:column;justify-content:center}}
 .profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,76px);width:min(100%,960px);margin:auto}
-.profiles img{aspect-ratio:1;height:auto}
+.headshot{aspect-ratio:1;overflow:hidden;position:relative}
+.headshot img{position:absolute;height:auto;max-width:none;filter:grayscale(1) contrast(1.05)}
+.joyeeta img{width:176.47%;left:-43%;top:-3.53%;filter:grayscale(1) brightness(1.12) contrast(1.04)}
+.puly img{width:135.15%;left:-25.74%;top:-50.2%}
 .profiles figcaption{margin:22px 0 16px}
 .profiles strong{display:block;font:normal clamp(25px,2.6vw,40px)/1.15 'Times New Roman',serif;letter-spacing:-.035em;color:var(--ink)}
 .profiles span{display:block;margin-top:9px;font:11px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:var(--rust)}
@@ -110,8 +113,7 @@ footer,footer nav{font-size:12px;gap:10px}
 @media(max-width:680px){.profiles{grid-template-columns:1fr;gap:46px;max-width:430px}.profiles figcaption{margin:16px 0 12px}.profiles strong{font-size:30px}}
 
 /* Editorial photography */
-.profiles img,.grid img,.pair img{filter:saturate(.8) contrast(1.045) brightness(.99) sepia(.08)}
-.profiles img{filter:saturate(.68) contrast(1.055) sepia(.12)}
+.grid img,.pair img{filter:saturate(.8) contrast(1.045) brightness(.99) sepia(.08)}
 .profiles figure{display:flex;flex-direction:column}
 .profiles figure>p{margin-bottom:22px}
 .copy a,.interlude a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#ae876e}
@@ -156,7 +158,6 @@ footer,footer nav{font-size:12px;gap:10px}
 }
 
 .ink{filter:url(#pressure)}
-.profiles img.puly{object-position:50% 68%;filter:none}
 .cape{overflow:hidden;position:relative}
 .cape::after{
  content:"";position:absolute;inset:0;pointer-events:none;
@@ -171,4 +172,20 @@ footer,footer nav{font-size:12px;gap:10px}
  .grid button:nth-child(2) .cape img{aspect-ratio:4/5}
  .grid .cape{aspect-ratio:3/4}
  .grid .cape img{width:106.67%;max-width:none}
+}
+
+#sudin img{aspect-ratio:5/4;object-fit:contain}
+#exhibition img{aspect-ratio:1;object-position:50% 54%}
+#exhibition figcaption{margin-top:14px}
+#exhibition .dates{font:italic 16px Georgia,serif;color:#685544}
+#looks [hidden]{display:none}
+#looks .tabs{margin-bottom:clamp(20px,3vw,48px)}
+#gamcha{max-width:1000px;margin:auto}
+#gamcha img{aspect-ratio:769/960}
+#gamcha h3{font-size:clamp(30px,3.5vw,52px);margin:0 0 .5em}
+#gamcha a{font-size:15px}
+.cape img,.cape::after{transform:scale(1.21);transform-origin:50% 68%}
+@media(max-width:760px){
+ #exhibition .copy{grid-row:1}
+ #sudin .tabs{gap:18px}
 }

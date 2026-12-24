@@ -35,12 +35,27 @@ for(const item of looks){
  $('.grid').append(button);
 }
 $('#close').onclick=()=>modal.close();
-const tabs=document.querySelectorAll('.tabs button');
-tabs.forEach((tab,i)=>tab.onclick=()=>{
- tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===tab)));
+function bindViews(selector, select){
+ const buttons=[...document.querySelectorAll(selector+' .tabs button')];
+ buttons.forEach((button,index)=>button.onclick=()=>{
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+  select(index);
+ });
+}
+bindViews('#studio',i=>{
  const img=$('.work img');
  img.src='images/'+['plan','drawing','wings'][i]+'.webp';
  img.alt=['Ochre dress sketch and repeat','Design sheet with four garments','White winged sleeves with the angular design from the top left of the sheet'][i];
+});
+const workshop=$('#sudin img');
+const workshopAlt=workshop.alt;
+bindViews('#sudin',i=>{
+ workshop.src=i?'images/applique.webp':'images/beraid.webp';
+ workshop.alt=i?'Two children wearing appliqué next to a red dress with a stitched figure in a green skirt.':workshopAlt;
+});
+bindViews('#looks',i=>{
+ $('#collection').hidden=i!==0;
+ $('#gamcha').hidden=i!==1;
 });
 
 const periods=[...document.querySelectorAll('.years button')];
